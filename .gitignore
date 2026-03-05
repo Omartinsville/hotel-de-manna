@@ -1,0 +1,11 @@
+node_modules
+dist
+.cache
+.vite
+.env
+.DS_Store
+.vscode
+*.log
+*.mp4
+*.mov
+*.zip
